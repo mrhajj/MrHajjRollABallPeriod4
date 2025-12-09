@@ -66,5 +66,5 @@
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj"
     },
-    "dotnet.defaultSolution": "MrHajjRollABallPeriod4.slnx"
+    "dotnet.defaultSolution": "MrHajjRollABallPeriod4.sln"
 }
